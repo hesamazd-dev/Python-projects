@@ -1,23 +1,27 @@
-# Number Guessing Game 🎮
+Python Projects 🐍
 
-## About the Project
-A simple number guessing game written in Python.
+A collection of beginner-friendly Python projects created while learning Python programming.
 
-The computer selects a random number between 1 and 100.
-The player tries to guess the correct number.
+Projects
 
-## Features
-- Random number generation
-- User input
-- Too High / Too Low hints
-- Counting attempts
+1. Number Guessing Game 🎮
 
-## Technologies
+A simple game where the computer selects a random number between 1 and 100, and the player tries to guess it.
+
+Concepts: Random Module, Loops, Conditions, User Input.
+
+2. Student Grade System 🎓
+
+A simple program for managing student names and grades, calculating the average grade, and searching for students.
+
+Concepts: Dictionaries, Functions, Loops, Conditions.
+
+Technologies
+
 - Python
-- Random Module
+- Google Colab
+- GitHub
 
-## How to Run
-1. Open the notebook in Google Colab.
-2. Run the code.
-3. Enter your guesses.
-4. Find the secret number!
+Purpose
+
+These projects are part of my journey to improve my Python programming and problem-solving skills.
